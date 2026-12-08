@@ -1,0 +1,38 @@
+/* Portfólio Diego Alexandre — escuro e moderno */
+body {
+  background: #0f1115;
+  color: #f2f2f2;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+header, main, footer { max-width: 900px; margin: 0 auto; padding: 32px 20px; }
+header { text-align: center; padding-top: 64px; }
+h1 { font-size: 48px; margin: 0; }
+h2 { border-bottom: 2px solid #7c5cff; padding-bottom: 8px; }
+a {
+  display: inline-block;
+  background: #7c5cff;
+  color: #fff;
+  padding: 10px 18px;
+  margin: 8px 6px 0 0;
+  border-radius: 8px;
+  text-decoration: none;
+}
+article {
+  background: #1a1d24;
+  border: 1px solid #2a2e38;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 16px 0;
+}
+footer { text-align: center; color: #9aa0aa; }
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.galeria figure { margin: 0; background: #14161c; border: 1px solid #2a2e38; border-radius: 12px; overflow: hidden; }
+.galeria img { width: 100%; height: auto; display: block; }
+.galeria figcaption { padding: 12px; font-size: 14px; color: #d7dae0; }
