@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>OVNI: Missão Terra</title>
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><title>ABDUX</title>
 <meta name="claude:search" content="Jogo 3D de abdução alienígena para navegador e celular. Pilote um disco voador, abduza pessoas, animais e recursos de uma fazenda, cidade e floresta cercadas por montanhas e praias, fuja de militares e fique invisível. Estilo arcade 3D com sons e explosão.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
@@ -373,7 +373,7 @@ function sv(){try{return JSON.parse(localStorage.getItem('abd'))}catch(e){return
 function sv2(v){try{if(v)localStorage.setItem('abd',JSON.stringify({lv:SP.lv,pts,lives}));else localStorage.removeItem('abd')}catch(e){}}
 function cnt(el,to){const t0=performance.now();(function f(n){const k=Math.min(1,(n-t0)/1600);el.textContent='Pontos: '+Math.round(to*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}
 function showOv(m){const o=$('ov'),t=$('t'),d=$('d'),g=$('go'),c=$('ct'),n=$('mn'),s=$('sc');o.dataset.m=m;lzSnd(0);if(eg){eg.gain.value=0;bg.gain.value=0}o.style.display='flex';$('hud').style.display='none';$('vl').style.display=m=='pause'?'flex':'none';$('art').innerHTML=(AR[m]||AR.menu)();s.textContent='';c.style.display='none';n.style.display='none';
- if(m=='menu'){t.innerHTML='OVNI<small>Missão Terra</small>';d.innerHTML=MD;g.textContent='Novo jogo';if(sv())c.style.display=''}
+ if(m=='menu'){t.innerHTML='ABDUX<small>Missão Terra</small>';d.innerHTML=MD;g.textContent='Novo jogo';if(sv())c.style.display=''}
  else if(m=='pause'){t.textContent='Pausado';d.textContent='Ajuste o som ou continue a missão.';g.textContent='Continuar';n.textContent='Finalizar partida';n.style.display=''}
  else{const w=m=='win';t.textContent=w?'Missão cumprida!':'Nave perdida';d.textContent=w?'A Terra foi estudada com sucesso. Bônus de vidas incluído.':'Os humanos derrubaram a sua nave. Tente de novo, explorador.';g.textContent='Jogar de novo';n.textContent='Menu principal';n.style.display='';cnt(s,pts)}}
 function play(){au();if(AC.state=='suspended')AC.resume();$('ov').style.display='none';$('hud').style.display='block';st='play'}
