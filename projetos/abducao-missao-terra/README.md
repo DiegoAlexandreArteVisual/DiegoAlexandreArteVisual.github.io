@@ -14,7 +14,7 @@ Laser
 
 Abduzir
 
-# Projeto Abdução Missão Terra
+# OVNI: Missão Terra
 
 Estude o planeta: abduza pessoas, animais e recursos e leve para a nave mãe. Fuja dos militares e fique invisível para despistá-los.\
 Computador: WASD ou setas para voar, Q e E para deslizar, Espaço para abduzir, F para atirar o laser, Shift ou V para ficar invisível, P para pausar.\
